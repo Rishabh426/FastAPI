@@ -1,0 +1,13 @@
+
+[project]
+name = "task-manager"
+version = "0.1.0"
+description = "Task Manager API"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi",
+    "psycopg[binary]",
+    "python-dotenv",
+    "sqlalchemy",
+    "uvicorn[standard]",
+]
